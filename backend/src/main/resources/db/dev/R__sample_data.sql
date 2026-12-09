@@ -1,0 +1,2 @@
+-- Sample data for the dev profile only (D37). Never loaded in production or tests.
+-- Filled in from Phase 2 on. Flyway re-runs this file whenever it changes.
