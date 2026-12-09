@@ -1,11 +1,13 @@
 spring:
   application:
     name: expense-tracker
-  datasource:
-    url: jdbc:mariadb://localhost:3307/expense_tracker
-    username: expense
-    password: expense
   jpa:
     hibernate:
       ddl-auto: validate
     open-in-view: false
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
